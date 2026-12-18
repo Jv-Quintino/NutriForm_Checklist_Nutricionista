@@ -3,18 +3,19 @@ const logoBase64 = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAApMAAAF7CAYAAA
 let fotos = {};
 const estrutura = {
   "Esteja limpo e saudável": [
-    "Pias para lavar as mãos estão com água morna, sinalização, papel toalha, sabonete?",
+    "Pias para lavar as mãos, sinalização, papel toalha, sabonete?",
     "Estão lavando as mãos corretamente?",
     "Lavam as mãos quando necessário?",
     "Estão usando luva ou pegador para alimentos prontos para consumo?",
-    "Associados livres de sintomas de doença de origem alimentar? (vômito, diarréia)",
+    "Manipulador livre de sintomas de doença de origem alimentar? (vômito, diarréia)",
     "Chefes e gerentes conhecem as orientações sobre associados doentes?",
   ],
 
   "Matenha Frio ou Quente": [
-    "1.Temperatura: Verificar 100% dos módulos da deli e açougue e 100% dos demais balcões 2x/dia (usar log de temperatura balcões 02 vezes ao dia)",
-    "2.Há horário de abastecimento de todos os produtos do balcão quente?",
-    "3.Temperatura quente: medir 6 produtos",
+    "Temperatura: Verificar 100% dos módulos da deli e açougue e 100% dos demais balcões 2x/dia (usar log de temperatura balcões 02 vezes ao dia)",
+    "Temperatura: Verificação de balcões e logs preenchidos",
+    "Há horário de abastecimento de todos os produtos do balcão quente?",
+    "Temperatura quente: medir 6 produtos",
   ],
 
   "Lave, enxágue, sanitize, enxague": [
